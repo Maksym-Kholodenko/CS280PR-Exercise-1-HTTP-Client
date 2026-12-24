@@ -1,0 +1,20 @@
+{
+  "name": "httpclient-customers",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node dist/app.cjs",
+    "client": "node dist/index.cjs",
+    "build": "webpack --config webpack.config.js",
+    "test": "node --test test/exercise.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "lib-http": "file:./dev_modules/lib-http"
+  },
+  "devDependencies": {
+    "webpack": "^5.114.2",
+    "webpack-cli": "^6.0.1"
+  }
+}
